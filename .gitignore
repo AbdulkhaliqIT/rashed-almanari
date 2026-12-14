@@ -1,0 +1,17 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Vercel / Logs
+node_modules/
+.vercel/
+*.log
+npm-debug.log*
+
